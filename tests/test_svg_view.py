@@ -567,6 +567,9 @@ def test_reference_pid_globe_valves_rects_match_renderer_global_bounds(qtbot: ob
         # stroke width on each side, as pyDEXPI >= 2.4 draws strokes that scale with the symbol.
         assert rendered_bounds.adjusted(-0.01, -0.01, 0.01, 0.01).contains(manual_rect)
         _assert_rect_close(manual_rect, rendered_bounds, tol=0.7)
+        # The stroke adds the same margin on opposite sides, so the two share their centre.
+        assert manual_rect.center().x() == pytest.approx(rendered_bounds.center().x(), abs=0.01)
+        assert manual_rect.center().y() == pytest.approx(rendered_bounds.center().y(), abs=0.01)
 
 
 def test_reference_pid_core_valve_rects_match_renderer_global_bounds(qtbot: object) -> None:
