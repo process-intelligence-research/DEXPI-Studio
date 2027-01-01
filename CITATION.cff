@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use DEXPI Studio, please cite it as below."
+title: "DEXPI Studio"
+type: software
+authors:
+  - family-names: Schweidtmann
+    given-names: Artur M.
+    affiliation: Delft University of Technology
+version: 0.1.2
+date-released: 2027-01-01
+license: AGPL-3.0
+repository-code: "https://github.com/process-intelligence-research/DEXPI-Studio"
+abstract: >-
+  Local-first, open-source desktop application for exploring DEXPI P&ID models with pyDEXPI.
+keywords:
+  - DEXPI
+  - P&ID
+  - pyDEXPI
+  - process engineering

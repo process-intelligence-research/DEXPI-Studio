@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Added `CITATION.cff`, so the release can be archived on Zenodo and cited. The application is unchanged.
+
 ## 0.1.1
 
 ### Validation and defective files
