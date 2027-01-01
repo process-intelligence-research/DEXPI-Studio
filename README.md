@@ -4,6 +4,7 @@ Desktop GUI for exploring DEXPI P&ID models with [pyDEXPI](https://github.com/pr
 
 <p align="center">
   <a href="https://github.com/process-intelligence-research/DEXPI-Studio/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-blue.svg" alt="License"></a>
+  <a href="https://doi.org/10.5281/zenodo.25868159"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25868159.svg" alt="DOI"></a>
   <img src="https://img.shields.io/badge/python-3.12%2B-blue.svg" alt="Python">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey" alt="Platform">
   <img src="https://img.shields.io/badge/local--first-no%20telemetry-green" alt="Local first">
@@ -137,6 +138,11 @@ ruff check .
 ruff format .
 mkdocs build
 ```
+
+## Citation
+
+If you use DEXPI Studio, please cite it with its Zenodo DOI, which always resolves to the latest version:
+[10.5281/zenodo.25868159](https://doi.org/10.5281/zenodo.25868159). The author and version are in [`CITATION.cff`](CITATION.cff).
 
 ## License
 
